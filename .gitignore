@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+venv/
+
+# PyCharm
+.idea/
+
+# Data and outputs (we usually don’t push raw or processed data)
+data/processed/
+features/
+model/
+result/
+
+# OS files
+.DS_Store
+Thumbs.db
