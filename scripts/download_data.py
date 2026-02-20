@@ -11,3 +11,6 @@ with open("data/raw/titanic.csv", "wb") as f:
     f.write(response.content)
 
 print("Dataset downloaded successfully.")
+
+
+print("Get resuklt")
